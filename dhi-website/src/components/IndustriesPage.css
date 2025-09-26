@@ -1,0 +1,408 @@
+/* Animations */
+.slide-in-left {
+  animation: slideInLeft 1s ease-out;
+  text-align: left;
+}
+
+.slide-in-right {
+  animation: slideInRight 1s ease-out 0.3s both;
+  text-align: left;
+}
+
+.slide-in-up {
+  animation: slideInUp 0.8s ease-out both;
+  text-align: left;
+}
+
+.fade-in {
+  animation: fadeIn 1s ease-out both;
+  text-align: left;
+}
+
+
+/* Full Screen Industries Page Styles */
+.industries-page {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  color: #333;
+  width: 100%;
+  min-height: 100vh;
+  margin: 0;
+  padding: 0;
+  text-align: left;
+  position: relative;
+}
+
+/* Hero Section */
+.industries-hero {
+  text-align: left;
+  padding: clamp(60px, 10vw, 100px) clamp(20px, 4vw, 40px);
+  background: linear-gradient(135deg, #2c1a4d 0%, #3a2a5e 50%, #4a3a6e 100%);
+  color: white;
+  position: relative;
+  overflow: hidden;
+  min-height: 60vh;
+  display: flex;
+  align-items: center;
+}
+
+.industries-hero::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100" opacity="0.1"><defs><pattern id="grid" width="10" height="10" patternUnits="userSpaceOnUse"><path d="M 10 0 L 0 0 0 10" fill="none" stroke="white" stroke-width="0.5"/></pattern></defs><rect width="100" height="100" fill="url(%23grid)"/></svg>');
+}
+
+.hero-content {
+  max-width: min(90vw, 1200px);
+  margin: 0 auto;
+  width: 100%;
+  position: relative;
+  z-index: 1;
+}
+
+.industries-hero h1 {
+  font-size: clamp(2rem, 6vw, 4rem);
+  margin-bottom: clamp(15px, 3vw, 20px);
+  text-align: left;
+  font-weight: 700;
+  line-height: 1.1;
+}
+
+.industries-hero p {
+  font-size: clamp(1rem, 3vw, 1.5rem);
+  opacity: 0.9;
+  text-align: left;
+  max-width: min(90vw, 800px);
+  margin-bottom: clamp(20px, 4vw, 40px);
+  line-height: 1.6;
+}
+
+.hero-stats {
+  display: flex;
+  gap: clamp(20px, 4vw, 60px);
+  margin-top: clamp(20px, 4vw, 30px);
+  flex-wrap: wrap;
+}
+
+.stat {
+  display: flex;
+  flex-direction: column;
+  min-width: 100px;
+}
+
+.stat-number {
+  font-size: clamp(2rem, 5vw, 3rem);
+  font-weight: 700;
+  margin-bottom: 5px;
+}
+
+.stat-label {
+  font-size: clamp(0.9rem, 2vw, 1.1rem);
+  opacity: 0.8;
+}
+
+/* Main Content */
+.industries-container {
+  max-width: min(95vw, 1200px);
+  margin: 0 auto;
+  padding: clamp(40px, 8vw, 80px) clamp(20px, 4vw, 40px);
+}
+
+.section-title {
+  margin-bottom: clamp(30px, 6vw, 60px);
+  text-align: left;
+}
+
+.section-title h2 {
+  font-size: clamp(1.8rem, 4vw, 2.5rem);
+  color: white;
+  margin-bottom: clamp(10px, 2vw, 15px);
+  font-weight: 700;
+}
+
+.section-title p {
+  font-size: clamp(1rem, 2.5vw, 1.2rem);
+  color: white;
+  max-width: min(90vw, 600px);
+}
+
+.industries-nav {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: clamp(10px, 2vw, 15px);
+  margin-bottom: clamp(30px, 6vw, 60px);
+}
+
+.industry-tab {
+  padding: clamp(12px, 2vw, 18px) clamp(15px, 3vw, 30px);
+  background: #F5EEF8;
+  border: none;
+  border-radius: 12px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  font-weight: 600;
+  color: #4A235A;
+  display: flex;
+  align-items: center;
+  gap: clamp(8px, 1.5vw, 12px);
+  box-shadow: 0 4px 15px rgba(106, 76, 147, 0.1);
+  justify-content: center;
+  min-height: 60px;
+}
+
+.industry-tab:hover {
+  background: #E8DAEF;
+  transform: translateY(-3px);
+  box-shadow: 0 8px 20px rgba(106, 76, 147, 0.15);
+}
+
+.industry-tab.active {
+  background: #6C3483;
+  color: white;
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(106, 76, 147, 0.2);
+}
+
+.tab-icon {
+  font-size: clamp(1.2rem, 3vw, 1.5rem);
+}
+
+.tab-text {
+  font-size: clamp(0.9rem, 2vw, 1rem);
+  text-align: center;
+}
+
+.industry-content {
+  min-height: 400px;
+  position: relative;
+  margin-bottom: clamp(40px, 8vw, 80px);
+}
+
+.industry-details {
+  display: none;
+  padding: clamp(20px, 4vw, 50px);
+  background: white;
+  border-radius: 20px;
+  box-shadow: 0 15px 40px rgba(106, 76, 147, 0.1);
+  margin-bottom: 40px;
+  text-align: left;
+  border-left: 6px solid #8E44AD;
+}
+
+.industry-details.active {
+  display: block;
+}
+
+.industry-header {
+  display: flex;
+  align-items: center;
+  margin-bottom: clamp(20px, 4vw, 40px);
+  padding-bottom: clamp(15px, 3vw, 25px);
+  border-bottom: 2px solid #F0E6F5;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+
+.industry-icon {
+  font-size: clamp(2rem, 5vw, 3rem);
+}
+
+.industry-details h2 {
+  color: #6C3483;
+  margin-bottom: 0;
+  font-size: clamp(1.5rem, 4vw, 2.2rem);
+  text-align: left;
+}
+
+.industry-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(300px, 100%), 1fr));
+  gap: clamp(30px, 5vw, 50px);
+}
+
+.industry-section {
+  text-align: left;
+}
+
+.industry-section h3 {
+  color: #8E44AD;
+  margin-bottom: clamp(15px, 3vw, 25px);
+  text-align: left;
+  font-size: clamp(1.2rem, 3vw, 1.5rem);
+  padding-bottom: clamp(10px, 2vw, 15px);
+  border-bottom: 2px solid #F0E6F5;
+}
+
+.industry-section ul {
+  list-style-type: none;
+  padding-left: 0;
+  text-align: left;
+}
+
+.industry-section li {
+  padding: clamp(10px, 2vw, 15px) 0;
+  border-bottom: 1px solid #f8f8f8;
+  position: relative;
+  padding-left: clamp(20px, 4vw, 30px);
+  text-align: left;
+  line-height: 1.6;
+  font-size: clamp(0.9rem, 2vw, 1.05rem);
+}
+
+.industry-section li:before {
+  content: "▸";
+  color: #8E44AD;
+  font-weight: bold;
+  position: absolute;
+  left: 0;
+  font-size: clamp(1rem, 2vw, 1.2rem);
+}
+
+.tech-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: clamp(8px, 1.5vw, 12px);
+  text-align: left;
+}
+
+.tech-tag {
+  background: #F4ECF7;
+  color: #6C3483;
+  padding: clamp(8px, 1.5vw, 10px) clamp(12px, 2vw, 18px);
+  border-radius: 20px;
+  font-size: clamp(0.8rem, 2vw, 1rem);
+  font-weight: 600;
+  border: 1px solid #E8DAEF;
+}
+
+.charts-section {
+  margin: clamp(40px, 8vw, 100px) 0;
+  text-align: left;
+}
+
+.charts-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(300px, 100%), 1fr));
+  gap: clamp(20px, 4vw, 40px);
+}
+
+.chart-container {
+  background: white;
+  padding: clamp(20px, 3vw, 30px);
+  border-radius: 15px;
+  box-shadow: 0 10px 30px rgba(106, 76, 147, 0.1);
+  text-align: left;
+  border-top: 5px solid #8E44AD;
+  height: clamp(300px, 40vh, 400px);
+  display: flex;
+  flex-direction: column;
+}
+
+.chart-container h3 {
+  text-align: left;
+  margin-bottom: clamp(15px, 3vw, 25px);
+  color: #8E44AD;
+  font-size: clamp(1.1rem, 3vw, 1.4rem);
+}
+
+.chart-wrapper {
+  flex: 1;
+  width: 100%;
+  min-height: 200px;
+  position: relative;
+}
+
+/* Mobile Optimizations */
+@media (max-width: 768px) {
+  .industries-nav {
+    grid-template-columns: 1fr;
+  }
+  
+  .industry-tab {
+    min-height: 50px;
+    justify-content: flex-start;
+    padding: 15px 20px;
+  }
+  
+  .hero-stats {
+    justify-content: space-around;
+  }
+  
+  .stat {
+    align-items: center;
+    text-align: center;
+    min-width: auto;
+    flex: 1;
+  }
+  
+  .charts-grid {
+    grid-template-columns: 1fr;
+  }
+  
+  .chart-container {
+    height: 300px;
+  }
+}
+
+@media (max-width: 480px) {
+  .industries-hero {
+    min-height: 50vh;
+    padding: 40px 15px;
+  }
+  
+  .industries-container {
+    padding: 30px 15px;
+  }
+  
+  .industry-details {
+    padding: 20px 15px;
+    border-radius: 15px;
+  }
+  
+  .industry-header {
+    flex-direction: column;
+    text-align: center;
+    gap: 10px;
+  }
+  
+  .tech-tags {
+    justify-content: center;
+  }
+  
+  .chart-container {
+    height: 280px;
+    padding: 15px;
+  }
+}
+
+/* Landscape mode optimizations */
+@media (max-width: 768px) and (orientation: landscape) {
+  .industries-hero {
+    min-height: 70vh;
+  }
+  
+  .chart-container {
+    height: 250px;
+  }
+  
+  .industry-content {
+    min-height: 300px;
+  }
+}
+
+/* Tablet optimizations */
+@media (min-width: 769px) and (max-width: 1024px) {
+  .charts-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  
+  .charts-grid .chart-container:last-child {
+    grid-column: 1 / -1;
+    max-width: 50%;
+    justify-self: center;
+  }
+}
+

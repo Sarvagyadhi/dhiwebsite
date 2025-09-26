@@ -1,0 +1,93 @@
+/* .chart-section {
+  padding: 80px 50px;
+  background: linear-gradient(135deg,#62632b 50%, #8c8ceb 100%);
+}
+
+.chart-container {
+  max-width: 800px;
+  margin: 0 auto;
+  background: white;
+  padding: 40px;
+  border-radius: 20px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+}
+
+@media (max-width: 768px) {
+  .chart-section {
+    padding: 60px 20px;
+  }
+  
+  .chart-container {
+    padding: 20px;
+  }
+} */
+ .chart-section {
+  padding: clamp(40px, 8vw, 80px) clamp(20px, 4vw, 50px);
+  background: linear-gradient(135deg, #62632b 50%, #8c8ceb 100%);
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.chart-container {
+  max-width: min(90vw, 1000px);
+  width: 100%;
+  margin: 0 auto;
+  background: white;
+  padding: clamp(20px, 4vw, 40px);
+  border-radius: 20px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+}
+
+.chart-wrapper {
+  width: 100%;
+  height: clamp(300px, 50vh, 500px);
+  position: relative;
+}
+
+/* Mobile Optimizations */
+@media (max-width: 768px) {
+  .chart-section {
+    padding: 30px 15px;
+    min-height: auto;
+  }
+  
+  .chart-container {
+    padding: 15px;
+    border-radius: 15px;
+  }
+  
+  .chart-wrapper {
+    height: 350px; /* Fixed height for mobile */
+  }
+}
+
+@media (max-width: 480px) {
+  .chart-section {
+    padding: 20px 10px;
+  }
+  
+  .chart-container {
+    padding: 12px;
+    border-radius: 12px;
+  }
+  
+  .chart-wrapper {
+    height: 300px;
+  }
+}
+
+/* Landscape mode for mobile */
+@media (max-width: 768px) and (orientation: landscape) {
+  .chart-wrapper {
+    height: 250px;
+  }
+}
+
+/* Tablet optimizations */
+@media (min-width: 769px) and (max-width: 1024px) {
+  .chart-wrapper {
+    height: 400px;
+  }
+}
